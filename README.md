@@ -1,6 +1,6 @@
 # oracle-gateway
 
-HTTP gateway for [OpenRouter](https://openrouter.ai/) with **model fallback**, **429 retry**, and **timeouts** — extracted from the [Зинаида](https://github.com/YehhiAleksandra/digital-oracle) bot.
+HTTP gateway for [OpenRouter](https://openrouter.ai/) with **model fallback**, **429 retry**, and **timeouts** — extracted from the Зинаида (private repository / закрытый репозиторий) bot.
 
 Keeps LLM keys and retry logic in one place so Telegram bots stay thin.
 
@@ -61,7 +61,7 @@ docker compose up --build
 
 ## Related
 
-- [digital-oracle](https://github.com/YehhiAleksandra/digital-oracle)
+- digital-oracle (private repository / закрытый репозиторий)
 - [astro-core](https://github.com/YehhiAleksandra/astro-core)
 
 ## License
